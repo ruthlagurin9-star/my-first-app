@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8fafc;
-  --foreground: #171717;
+  --background: #080a0f;
+  --foreground: #f8fafc;
 }
 
 @theme inline {
@@ -24,10 +24,8 @@ body {
   padding: 0;
 }
 
-/* Smooth link transitions */
 a {
-  text-decoration: none;
-  transition: all 0.3s ease;
+  transition: color 0.2s ease;
 }
 
 /* Text selection color */

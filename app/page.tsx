@@ -2,29 +2,29 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gray-50">
+    <main className="min-h-screen bg-[#080a0f] text-slate-100">
       <section className="max-w-5xl mx-auto px-6 py-24">
-        <div className="bg-white rounded-2xl shadow-lg p-10 md:p-16">
-          <p className="text-blue-600 font-semibold mb-4">
+        <div className="p-10 md:p-16">
+          <p className="text-blue-300 font-semibold mb-4">
             WELCOME TO MY PERSONAL WEBSITE
           </p>
 
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-            Hello, I am <span className="text-blue-600">Ruth Lagurin!</span>
+          <h1 className="text-4xl md:text-6xl font-bold text-slate-100 mb-6">
+            Hello, I am <span className="text-blue-300">Ruth Lagurin!</span>
           </h1>
 
-          <p className="text-lg text-gray-600 leading-relaxed mb-4">
+          <p className="text-lg text-slate-300 leading-relaxed mb-4">
             I am a BSIT student from Mater Dei College,
             passionate about learning technology and
             exploring the world of web development.
           </p>
 
-          <p className="text-lg text-gray-600 leading-relaxed mb-4">
+          <p className="text-lg text-slate-300 leading-relaxed mb-4">
             I enjoy playing with cats and dogs. They bring
             happiness and fun to my everyday life.
           </p>
 
-          <p className="text-lg text-gray-600 leading-relaxed mb-8">
+          <p className="text-lg text-slate-300 leading-relaxed mb-8">
             During my free time, I love playing online games
             and watching K-dramas.
           </p>
@@ -39,14 +39,14 @@ export default function Home() {
 
             <Link
               href="/about"
-              className="border border-gray-300 text-gray-700 px-7 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
+              className="border border-slate-600 text-slate-200 px-7 py-3 rounded-lg font-semibold hover:bg-slate-800 transition"
             >
               About Me
             </Link>
           </div>
         </div>
 
-        <p className="text-center text-gray-400 mt-8 text-sm">
+        <p className="text-center text-slate-500 mt-8 text-sm">
           © 2026 Ruth Lagurin | My Personal Website
         </p>
       </section>
