@@ -1,6 +1,8 @@
 import Link from "next/link";
+import FavoriteButton from "./favorite-button";
 import { notFound } from "next/navigation";
 import { projects } from "@/lib/projects";
+
 
 type Props = {
   params: Promise<{
@@ -32,6 +34,9 @@ export default async function ProjectDetails({ params }: Props) {
       <h1>{project.name}</h1>
 
       <p>{project.description}</p>
+
+
+<FavoriteButton />
 
       <Link href="/projects">← Back to Projects</Link>
     </main>
