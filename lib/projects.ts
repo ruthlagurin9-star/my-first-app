@@ -6,21 +6,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "personal-portfolio",
-    name: "Personal Portfolio Website",
+    slug: "planning-system",
+    name: "Planning and Scheduling System",
     description:
-      "A personal website introducing myself as a BSIT student from Mater Dei College. It contains my background, interests, and projects.",
+      "A system for managing and schedules and  activities.",
   },
   {
-    slug: "planova-system",
-    name: "Planova Planning and Scheduling System",
+    slug: "personal-website",
+    name: "Ppersonal website",
     description:
-      "A planning and scheduling system designed to help users organize activities, manage schedules, and monitor their tasks.",
+      "A personal website usigng next.js.",
   },
   {
-    slug: "personal-organizer",
-    name: "Personal Organizer System",
+    slug: "student-registration",
+    name: "Student Registration System",
     description:
-      "A web application that helps users manage their personal schedules and organize important activities.",
+      "A web system for managing .",
   },
 ];
